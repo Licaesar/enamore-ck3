@@ -1,6 +1,6 @@
-﻿# Polycarater (Enamore)
+﻿# Enamore
 
-Mod de Crusader Kings III que reúne interações de prisão, uma interação de família, uma decisão de orgia do harém e um sistema de casamento múltiplo, o **Enamore**. Feito para o jogo **1.20.1.1 (Crozier)**.
+Mod de Crusader Kings III que reúne interações de prisão, uma interação de família, uma decisão de orgia do harém e um sistema de casamento múltiplo, o **Enamore**. Atualizado para o jogo **1.21 (Florin)**. Até 28/11/2026 o mod se chamava Polycarater; a pasta, o repositório e o prefixo `pcr_` continuam os mesmos.
 
 O mod foi refeito a partir de quatro mods de outros autores, que estavam misturados e desatualizados. Todos os arquivos e chaves passaram a usar o prefixo `pcr_`, os erros de script foram corrigidos e tudo foi ajustado à versão 1.20. A localização está em inglês, e os comentários do código, em português.
 
@@ -8,7 +8,7 @@ O mod foi refeito a partir de quatro mods de outros autores, que estavam mistura
 
 ### Enamore
 
-- **Traço Enamore** (`pcr_enamore`): permite ter até **10 esposas**, independentemente do que a fé ou a cultura permitem. Aparece no designer de personagem (custo 20).
+- **Traço Enamore** (`pcr_enamore`): permite ter até **20 esposas**, independentemente do que a fé ou a cultura permitem. Aparece no designer de personagem (custo 20).
 - **Tradição Enamore Customs** (`tradition_pcr_enamore_customs`): só quem tem o traço pode ter várias esposas; os outros membros da cultura ficam com uma. Substitui as tradições Monogamous, Polygamous e Concubines.
 - **Decisão Establish Enamore Customs**: o governante com o traço adota a tradição na própria cultura.
 - **Decisão Embrace Enamore**: o jogador que vive numa cultura com a tradição recebe o traço por **500 de piedade**.
@@ -61,7 +61,7 @@ O mod foi refeito a partir de quatro mods de outros autores, que estavam mistura
 
 - O mod sobrescreve um único gatilho vanilla, o `can_marry_trigger`, em `common/scripted_triggers/zz_pcr_marriage_overrides.txt`. Mods que também o sobrescrevem entram em conflito; vence o que carregar por último.
 - O aviso de nascimento é anexado ao `on_birth_child` por um on_action próprio. Os eventos vanilla desse on_action continuam funcionando.
-- O mod sobrescreve o arquivo inteiro `gui/window_character.gui` (base: vanilla 1.20.1.1) para a linha de esposas. Mods que também sobrescrevem esse arquivo, como o **Ethnicities and Portraits Expanded**, entram em conflito: vence o que carregar por último, e as mudanças do outro somem da ficha de personagem. Para usar os dois, é preciso um patch que junte as duas versões e carregue depois de ambos.
+- O mod sobrescreve o arquivo inteiro `gui/window_character.gui` (base: vanilla 1.21) para a linha de esposas. Mods que também sobrescrevem esse arquivo, como o **Ethnicities and Portraits Expanded**, entram em conflito: vence o que carregar por último, e as mudanças do outro somem da ficha de personagem. Para usar os dois, é preciso um patch que junte as duas versões e carregue depois de ambos.
 - A orgia usa o flag `is_naked` (o mesmo do Love Marriage) para despir as personagens; só tem efeito visual com um mod de retrato que o leia. A janela de evento é a vanilla (retratos esquerdo, direito e central inferior).
 - **Love Marriage Family**: se a regra de gravidez realista estiver ligada, ela cancela gravidezes em que mãe e pai não estão no mesmo lugar. O evento marca a prisioneira com o flag `allow_event_pregnancy`, que é a exceção que o próprio Love Marriage usa para gravidez criada por evento. Sem o Love Marriage, esse flag não faz nada.
 
@@ -93,7 +93,7 @@ O mod foi refeito a partir de quatro mods de outros autores, que estavam mistura
 
 ## Validação
 
-- Validado com o [ck3-tiger](https://github.com/amtep/tiger) para 1.20. O Tiger acusa só 2 erros de `datafunctions` em linhas vanilla do `window_character.gui`, que são falsos positivos: o Tiger ainda não conhece essas funções da 1.20.
+- Validado com um validador derivado do [ck3-tiger](https://github.com/amtep/tiger) para a 1.21. Ele acusa só 2 erros de `datafunctions` em linhas vanilla do `window_character.gui`, que são falsos positivos.
 - Testado em jogo na 1.20.1.1 em 16/10/2026, sem nenhum erro do mod no `error.log`. A interação pessoal e a ficha de personagem foram testadas no mesmo dia, com 2, 3, 4 e 10 esposas.
 
 ## Créditos

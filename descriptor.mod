@@ -4,5 +4,5 @@ tags={
 	"Decisions"
 	"Events"
 }
-name="Polycarater"
-supported_version="1.20.1.2"
+name="Enamore"
+supported_version="1.21.*"

@@ -53,8 +53,8 @@ O mod foi refeito a partir de quatro mods de outros autores, que estavam mistura
 
 ## Instalação
 
-1. Copie a pasta para `Documents\Paradox Interactive\Crusader Kings III\mod\polycarater`.
-2. Crie `mod\polycarater.mod` com o conteúdo do `descriptor.mod` mais a linha `path="<caminho completo da pasta>"`.
+1. Copie a pasta para `Documents\Paradox Interactive\Crusader Kings III\mod\enamore`.
+2. Crie `mod\enamore.mod` com o conteúdo do `descriptor.mod` mais a linha `path="<caminho completo da pasta>"`.
 3. Ative o mod no launcher, de preferência perto do fim da ordem de carga.
 
 ## Compatibilidade
